@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ghulam Ali | Digital Marketing × AI</title>
+<meta name="description" content="Ghulam Ali — Digital Marketing & AI Portfolio. Meta Ads, Lead Generation, SEO, Social Media Marketing and AI-powered marketing.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:#07070b;color:#fff;line-height:1.6}
+a{text-decoration:none;color:inherit}.container{width:90%;max-width:1180px;margin:auto}
+section{padding:100px 0}.gold{color:#d6b33f}
+nav{position:fixed;top:0;left:0;width:100%;height:75px;z-index:1000;background:rgba(7,7,11,.92);backdrop-filter:blur(15px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav-inner{height:75px;display:flex;justify-content:space-between;align-items:center}.logo{font-size:21px;font-weight:bold;letter-spacing:1px}.logo span{color:#d6b33f}
+.nav-links{display:flex;gap:22px;list-style:none}.nav-links a{color:#ddd;font-size:13px;transition:.3s}.nav-links a:hover{color:#d6b33f}.menu{display:none;font-size:27px;cursor:pointer}
+.hero{min-height:100vh;display:flex;align-items:center;text-align:center;position:relative;overflow:hidden;padding-top:75px}
+.hero:before{content:"";position:absolute;width:550px;height:550px;background:rgba(201,162,39,.13);filter:blur(130px);border-radius:50%;top:12%;left:50%;transform:translateX(-50%)}
+.hero-content{position:relative;z-index:2;width:100%}.badge{display:inline-block;border:1px solid rgba(201,162,39,.55);color:#e1c25b;padding:9px 20px;border-radius:30px;font-size:12px;letter-spacing:1px;margin-bottom:25px}
+.hero h1{font-size:clamp(52px,9vw,100px);line-height:1;letter-spacing:-4px}.hero h2{margin-top:25px;font-size:clamp(22px,4vw,38px);font-weight:500}.hero p{max-width:720px;margin:25px auto;color:#aaa;font-size:17px}
+.buttons{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin-top:30px}.btn{padding:14px 26px;border-radius:8px;font-weight:bold;border:1px solid #c9a227;transition:.3s;display:inline-block}.btn-primary{background:#c9a227;color:#080808}.btn-outline{color:#d6b33f}.btn:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(201,162,39,.2)}
+.section-title{text-align:center;margin-bottom:55px}.section-title span{color:#d6b33f;font-size:12px;text-transform:uppercase;letter-spacing:3px}.section-title h2{font-size:42px;margin-top:8px}.section-title p{color:#999;max-width:680px;margin:12px auto}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-text p{color:#aaa;margin-bottom:18px}.profile-box{padding:32px;border:1px solid rgba(255,255,255,.1);background:linear-gradient(145deg,#111117,#09090d);border-radius:18px}.profile-item{display:flex;justify-content:space-between;gap:20px;padding:15px 0;border-bottom:1px solid rgba(255,255,255,.08)}.profile-item:last-child{border-bottom:0}.profile-item span:first-child{color:#888}.profile-item span:last-child{color:#eee;text-align:right}
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:#0e0e14;border:1px solid rgba(255,255,255,.08);padding:28px;border-radius:16px;transition:.3s}.card:hover{transform:translateY(-7px);border-color:rgba(201,162,39,.55)}.card-icon{font-size:32px;margin-bottom:15px}.card h3{margin-bottom:12px}.card p,.card li{color:#999;font-size:14px}.card ul{padding-left:18px}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:25px}.project{background:#0e0e14;border:1px solid rgba(255,255,255,.08);border-radius:18px;overflow:hidden;transition:.3s}.project:hover{transform:translateY(-5px);border-color:rgba(201,162,39,.4)}.project-top{padding:30px;background:linear-gradient(135deg,#171719,#0d0d11)}.project-number{color:#c9a227;font-size:12px;letter-spacing:2px}.project h3{font-size:25px;margin:8px 0}.project-content{padding:30px}.project-content p{color:#999}.tag{display:inline-block;margin:7px 3px 0 0;padding:6px 10px;border-radius:20px;background:#19191f;color:#d6b33f;font-size:11px}
+.funnel{max-width:800px;margin:auto}.funnel-step{background:#101016;border:1px solid rgba(201,162,39,.3);padding:20px;margin:10px 0;text-align:center;border-radius:10px;font-weight:bold}.arrow{text-align:center;color:#d6b33f}
+.ai-section{background:linear-gradient(180deg,#09090d,#11100d,#09090d)}.ai-workflow{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.workflow{text-align:center;padding:22px 12px;background:#111116;border-radius:12px;border:1px solid rgba(255,255,255,.08)}.workflow strong{display:block;color:#d6b33f;margin-bottom:8px}.workflow p{color:#888;font-size:13px}
+.tools{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.tool{padding:13px 20px;background:#111116;border:1px solid rgba(255,255,255,.1);border-radius:30px;color:#ddd;transition:.3s}.tool:hover{color:#d6b33f;border-color:#d6b33f}
+.kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.kpi{padding:22px 10px;background:#101016;border:1px solid rgba(255,255,255,.08);border-radius:12px;text-align:center}.kpi strong{display:block;color:#d6b33f;font-size:24px}.kpi span{color:#888;font-size:12px}
+.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.resume-box{max-width:850px;margin:auto;padding:45px;text-align:center;background:#101016;border:1px solid rgba(201,162,39,.35);border-radius:20px}.resume-box h3{font-size:32px;margin-bottom:8px}.resume-box p{color:#999;margin-bottom:20px}
+.contact{text-align:center}.contact-box{max-width:900px;margin:auto}.contact-box>p{color:#999;margin:20px auto 30px}.contact-info{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}.contact-info a{padding:12px 17px;background:#111116;border:1px solid rgba(255,255,255,.08);border-radius:8px;font-size:13px;transition:.3s}.contact-info a:hover{color:#d6b33f;border-color:#d6b33f;transform:translateY(-3px)}
+footer{padding:30px 0;border-top:1px solid rgba(255,255,255,.08);text-align:center;color:#777;font-size:13px}
+@media(max-width:950px){.nav-links{display:none;position:absolute;top:75px;left:0;width:100%;background:#09090d;flex-direction:column;padding:25px;text-align:center}.nav-links.active{display:flex}.menu{display:block}.about-grid,.projects{grid-template-columns:1fr}.skills-grid{grid-template-columns:repeat(2,1fr)}.ai-workflow{grid-template-columns:repeat(2,1fr)}.kpis{grid-template-columns:repeat(3,1fr)}.case-grid{grid-template-columns:1fr}}
+@media(max-width:600px){section{padding:75px 0}.skills-grid,.ai-workflow{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:52px}.section-title h2{font-size:32px}.profile-item{flex-direction:column;gap:5px}.profile-item span:last-child{text-align:left}}
+</style>
+</head>
+<body>
+
+<nav><div class="container nav-inner">
+<a href="#home" class="logo">♛ <span>GHULAM ALI</span></a>
+<ul class="nav-links" id="navLinks">
+<li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#ai">AI × Marketing</a></li><li><a href="#case-studies">Case Studies</a></li><li><a href="#resume">Resume</a></li><li><a href="#contact">Contact</a></li>
+</ul><div class="menu" onclick="toggleMenu()">☰</div>
+</div></nav>
+
+<section class="hero" id="home"><div class="container hero-content">
+<div class="badge">🚀 DIGITAL MARKETING × AI</div>
+<h1>GHULAM <span class="gold">ALI</span></h1>
+<h2>Turning Ideas → Campaigns → Leads → Growth.</h2>
+<p>Aspiring Digital Marketer focused on Meta Ads, Lead Generation, SEO, Social Media Marketing, Analytics and AI-powered marketing.</p>
+<div class="buttons"><a href="#projects" class="btn btn-primary">🚀 View My Work</a><a href="#contact" class="btn btn-outline">📩 Contact Me</a></div>
+</div></section>
+
+<section id="about"><div class="container">
+<div class="section-title"><span>WHO I AM</span><h2>About Me</h2><p>Marketing mindset. Creative thinking. AI-powered execution.</p></div>
+<div class="about-grid"><div class="about-text">
+<p>I'm <strong>Ghulam Ali</strong>, an aspiring Digital Marketer with a strong interest in performance marketing, lead generation, social media strategy and artificial intelligence.</p>
+<p>I enjoy turning marketing objectives into practical campaigns, researching audiences, developing content strategies and using AI tools to improve productivity.</p>
+<p>My goal is to join a professional <strong>Digital Marketing Agency</strong>, learn from experienced marketers and contribute to real campaigns.</p>
+</div>
+<div class="profile-box">
+<div class="profile-item"><span>🎓 Qualification</span><span>Matric — Computer Science</span></div>
+<div class="profile-item"><span>💼 Career Goal</span><span>Digital Marketing Agency</span></div>
+<div class="profile-item"><span>📊 Main Focus</span><span>Performance Marketing</span></div>
+<div class="profile-item"><span>🎯 Specialization</span><span>Lead Generation</span></div>
+<div class="profile-item"><span>🤖 Interest</span><span>AI × Marketing</span></div>
+<div class="profile-item"><span>🌐 Languages</span><span>English • Urdu • Sindhi • Punjabi • Siraiki • Korean</span></div>
+</div></div></div></section>
+
+<section id="skills"><div class="container">
+<div class="section-title"><span>MY EXPERTISE</span><h2>Digital Marketing Skills</h2><p>The areas I am building practical experience in.</p></div>
+<div class="skills-grid">
+<div class="card"><div class="card-icon">📈</div><h3>Performance Marketing</h3><ul><li>Meta Ads</li><li>Facebook & Instagram Campaigns</li><li>Audience Targeting</li><li>Budget Planning</li><li>Campaign Optimization</li></ul></div>
+<div class="card"><div class="card-icon">🎯</div><h3>Lead Generation</h3><ul><li>Lead Funnels</li><li>Customer Personas</li><li>Audience Research</li><li>Lead Qualification</li><li>Conversion Strategy</li></ul></div>
+<div class="card"><div class="card-icon">📱</div><h3>Social Media Marketing</h3><ul><li>Content Planning</li><li>Reels Concepts</li><li>Captions</li><li>Engagement Strategy</li><li>Brand Positioning</li></ul></div>
+<div class="card"><div class="card-icon">🔎</div><h3>SEO</h3><ul><li>Keyword Research</li><li>Search Intent</li><li>On-Page SEO</li><li>Meta Titles</li><li>Content Planning</li></ul></div>
+<div class="card"><div class="card-icon">🤖</div><h3>AI Marketing</h3><ul><li>AI Content Creation</li><li>AI Ad Copy</li><li>AI Research</li><li>Chatbots</li><li>Marketing Automation Concepts</li></ul></div>
+<div class="card"><div class="card-icon">📊</div><h3>Analytics</h3><ul><li>CTR</li><li>CPC</li><li>CPM</li><li>CPL</li><li>Conversion Rate</li></ul></div>
+</div></div></section>
+
+<section id="projects"><div class="container">
+<div class="section-title"><span>PORTFOLIO</span><h2>Featured Projects</h2><p>Concept projects created to demonstrate practical marketing skills.</p></div>
+<div class="projects">
+<div class="project"><div class="project-top"><div class="project-number">PROJECT 01</div><h3>Meta Ads Lead Generation</h3><p>LuxeWear — Fashion E-Commerce</p></div><div class="project-content"><p>Designed a complete demo Meta Ads campaign including audience targeting, campaign structure, creative strategy and lead generation.</p><br><span class="tag">Meta Ads</span><span class="tag">Lead Generation</span><span class="tag">Audience Targeting</span><span class="tag">Campaign Strategy</span></div></div>
+<div class="project"><div class="project-top"><div class="project-number">PROJECT 02</div><h3>30-Day Social Media Strategy</h3><p>UrbanBite — Restaurant</p></div><div class="project-content"><p>Created a complete social media content strategy designed to improve awareness, engagement and customer inquiries.</p><br><span class="tag">Content Strategy</span><span class="tag">Instagram</span><span class="tag">Reels</span><span class="tag">Engagement</span></div></div>
+<div class="project"><div class="project-top"><div class="project-number">PROJECT 03</div><h3>SEO Strategy</h3><p>Digital Growth Agency</p></div><div class="project-content"><p>Developed a demo keyword and on-page SEO strategy based on search intent and commercial opportunities.</p><br><span class="tag">SEO</span><span class="tag">Keywords</span><span class="tag">Content</span><span class="tag">On-Page SEO</span></div></div>
+<div class="project"><div class="project-top"><div class="project-number">PROJECT 04</div><h3>Marketing Analytics</h3><p>Campaign Performance Dashboard</p></div><div class="project-content"><p>Created an illustrative performance report showing how marketers can monitor CTR, CPC, CPL, leads and conversions.</p><br><span class="tag">Analytics</span><span class="tag">KPIs</span><span class="tag">Reporting</span></div></div>
+</div></div></section>
+
+<section><div class="container"><div class="section-title"><span>CONVERSION STRATEGY</span><h2>Lead Generation Funnel</h2><p>A practical framework for turning advertising traffic into qualified leads.</p></div>
+<div class="funnel"><div class="funnel-step">📱 SOCIAL MEDIA AD</div><div class="arrow">↓</div><div class="funnel-step">🌐 LANDING PAGE</div><div class="arrow">↓</div><div class="funnel-step">📝 LEAD FORM</div><div class="arrow">↓</div><div class="funnel-step">🎯 LEAD QUALIFICATION</div><div class="arrow">↓</div><div class="funnel-step">💬 FOLLOW-UP</div><div class="arrow">↓</div><div class="funnel-step">💰 SALES CONVERSION</div></div></div></section>
+
+<section class="ai-section" id="ai"><div class="container">
+<div class="section-title"><span>AI POWERED</span><h2>AI × Digital Marketing</h2><p>Using artificial intelligence to improve research, content creation, creativity and marketing workflows.</p></div>
+<div class="ai-workflow">
+<div class="workflow"><strong>01</strong>Research<p>Audience & competitor research</p></div>
+<div class="workflow"><strong>02</strong>Strategy<p>Campaign ideas & planning</p></div>
+<div class="workflow"><strong>03</strong>Content<p>Ad copy & content ideas</p></div>
+<div class="workflow"><strong>04</strong>Creative<p>AI-assisted visual concepts</p></div>
+<div class="workflow"><strong>05</strong>Optimization<p>Performance analysis</p></div>
+</div><br><br>
+<div class="tools"><div class="tool">ChatGPT</div><div class="tool">Gemini</div><div class="tool">Claude</div><div class="tool">DeepSeek</div><div class="tool">Canva AI</div><div class="tool">CapCut AI</div></div>
+</div></section>
+
+<section><div class="container"><div class="section-title"><span>DATA & PERFORMANCE</span><h2>Sample Campaign Dashboard</h2><p>Illustrative demo data created for portfolio presentation.</p></div>
+<div class="kpis"><div class="kpi"><strong>125K</strong><span>Impressions</span></div><div class="kpi"><strong>82K</strong><span>Reach</span></div><div class="kpi"><strong>2.7%</strong><span>CTR</span></div><div class="kpi"><strong>Rs.19</strong><span>CPC</span></div><div class="kpi"><strong>386</strong><span>Leads</span></div><div class="kpi"><strong>Rs.142</strong><span>CPL</span></div></div>
+</div></section>
+
+<section id="case-studies"><div class="container">
+<div class="section-title"><span>CASE STUDIES</span><h2>Marketing Concepts</h2><p>Strategic projects demonstrating how I approach marketing challenges.</p></div>
+<div class="case-grid">
+<div class="card"><div class="card-icon">👗</div><h3>Fashion Brand</h3><br><p><strong>Challenge:</strong> Low online visibility.</p><p><strong>Strategy:</strong> Meta Ads + Social Content.</p><p><strong>Goal:</strong> Generate qualified leads.</p></div>
+<div class="card"><div class="card-icon">🍔</div><h3>Restaurant</h3><br><p><strong>Challenge:</strong> Low social engagement.</p><p><strong>Strategy:</strong> Reels + promotional content.</p><p><strong>Goal:</strong> Increase customer inquiries.</p></div>
+<div class="card"><div class="card-icon">💼</div><h3>Marketing Agency</h3><br><p><strong>Challenge:</strong> Need new clients.</p><p><strong>Strategy:</strong> Lead generation funnel.</p><p><strong>Goal:</strong> Generate agency leads.</p></div>
+</div></div></section>
+
+<section><div class="container"><div class="section-title"><span>TECH STACK</span><h2>Tools I Work With</h2></div>
+<div class="tools"><div class="tool">Meta Ads Manager</div><div class="tool">Meta Business Suite</div><div class="tool">Google Ads</div><div class="tool">Google Analytics</div><div class="tool">Canva</div><div class="tool">CapCut</div><div class="tool">ChatGPT</div><div class="tool">Gemini</div><div class="tool">Claude</div><div class="tool">DeepSeek</div><div class="tool">Excel</div><div class="tool">Power BI</div></div>
+</div></section>
+
+<section id="resume"><div class="container">
+<div class="section-title"><span>CAREER</span><h2>My Resume</h2><p>Ready to learn, execute and grow with a professional marketing team.</p></div>
+<div class="resume-box"><h3>Ghulam Ali</h3><p>Digital Marketing × AI</p><p><strong>Qualification:</strong> Matric — Computer Science</p><p><strong>Focus:</strong> Meta Ads • Lead Generation • SEO • Social Media • AI Marketing</p>
+<a href="Ghulam-Ali-CV.pdf" class="btn btn-primary" download>⬇️ Download CV</a></div>
+</div></section>
+
+<section id="contact"><div class="container contact">
+<div class="section-title"><span>LET'S CONNECT</span><h2>Let's Build Something That Grows.</h2></div>
+<div class="contact-box"><p>I'm currently looking for opportunities to join a Digital Marketing Agency where I can apply my skills, learn from experienced professionals and contribute to real campaigns.</p>
+<div class="contact-info">
+<a href="mailto:gkali0008629@gmail.com">📧 Email 01</a>
+<a href="mailto:aghulamali782@gmail.com">📧 Email 02</a>
+<a href="tel:+92309214208">📱 +92 309 214208</a>
+<a href="tel:+923472319495">📱 +92 347 2319495</a>
+<a href="https://wa.me/92309214208" target="_blank">💬 WhatsApp 01</a>
+<a href="https://wa.me/923472319495" target="_blank">💬 WhatsApp 02</a>
+<a href="https://www.facebook.com/share/197v8KhEnd/" target="_blank">📘 Facebook 01</a>
+<a href="https://www.facebook.com/share/1EZgsH3qdf/" target="_blank">📘 Facebook 02</a>
+<a href="https://www.facebook.com/share/1RbQN52XUD/" target="_blank">📘 Facebook 03</a>
+<a href="https://www.facebook.com/share/19VuabHvYP/" target="_blank">📘 Facebook 04</a>
+<a href="https://www.instagram.com/ghulam57490?igsh=azZia2QxcG1xNWN2" target="_blank">📸 Instagram 01</a>
+<a href="https://www.instagram.com/marketingbyraj3?igsi=NmUwczI0ZDhnYXF5" target="_blank">📸 Instagram 02</a>
+<a href="https://www.instagram.com/raja.ali0747?igsh=Z25tZnp4cmVpdGh3" target="_blank">📸 Instagram 03</a>
+<a href="https://www.tiktok.com/@ghulamali03?_r=1&_t=ZS-991eniiqCb2" target="_blank">🎵 TikTok 01</a>
+<a href="https://www.tiktok.com/@ghulamaliali536?_r=1&_t=ZS-991emKXKwkC" target="_blank">🎵 TikTok 02</a>
+</div>
+<div class="buttons"><a href="mailto:gkali0008629@gmail.com" class="btn btn-primary">🚀 Contact Me</a><a href="https://wa.me/92309214208" target="_blank" class="btn btn-outline">💬 WhatsApp Me</a></div>
+</div></div></section>
+
+<footer><div class="container">© 2026 <strong>Ghulam Ali</strong> — Digital Marketing × AI<br><br>Turning Ideas → Campaigns → Leads → Growth.</div></footer>
+
+<script>
+function toggleMenu(){document.getElementById("navLinks").classList.toggle("active")}
+document.querySelectorAll(".nav-links a").forEach(link=>link.addEventListener("click",()=>document.getElementById("navLinks").classList.remove("active")));
+</script>
+</body>
+</html>
